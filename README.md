@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Oi! 👋</h1>
 
-<!--
-**krolyneoli/krolyneoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Code + design to solve real problems.
+</p>
 
-Here are some ideas to get you started:
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4eee1173-8572-4bd8-8292-64b2d53646c0" width="300"/>
+</p>
+
+<br><br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krolyneoli&layout=compact"/>
+</p>
